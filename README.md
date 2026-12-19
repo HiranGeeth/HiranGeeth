@@ -9,6 +9,7 @@
 
 | Project | Description | Tech Stack |
 |--------|-------------|------------|
+| 📡 [KAIROS](https://github.com/HiranGeeth/KAIROS) | An explainable agentic LLM framework for intent translation, ML-based dynamic network slicing and Linux kernel-level resource allocation, built as a research testbed for intent-driven 6G networking | Python, XGBoost, Ollama, React, tc/iptables |
 | [📶 HFSS-3x3-Patch-Antenna-Array-Beamforming](https://github.com/HiranGeeth/Ansys-HFSS-3x3-Patch-Array-Beamforming) | 5G Sub-6GHz phased antenna array design in Ansys HFSS featuring 3x3 probe-fed microstrip patches; demonstrates electronic beamforming via progressive phase excitation using FADDM solver for rapid full-wave array synthesis | Ansys HFSS, FADDM, Phased Arrays, Beamforming, 5G Sub-6GHz |
 | [ 🛠️ PCB-Designs](https://github.com/HiranGeeth/PCB_Designs) | MCU based custom PCB boards with USB-C, functioning GPIOs and 3.3 V LDO. Reusable in future designs| KiCad V9.0, ERC/DRC |
 | [ ᯤ SDR-Spectrum-Analysis-AI](https://github.com/HiranGeeth/SDR-Spectrum-Analysis-AI) | RTL-SDR-v3 based Real-Time RF modulation classifier + Spectrum Analyzer that use a hybrid CNN-Random Forest ensemble | Python, TensorFlow, Scikit-learn, RTL-SDR, Streamlit, NumPy, SciPy |
